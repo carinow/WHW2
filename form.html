@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<head>
+
+<html lang="en">
+
+<meta charset="UTF-8">
+
+
+  <!-- Heading for the form -->
+  <h1>Favorite Alien Movie Survey</h1>
+
+  <!--Navigation Links-->
+  <a href="index.html">Home</a>
+  <a href="table.html">List of All Alien Movies</a>
+  <a href="form.html">Survey Form</a><br>
+  <br>
+
+  <!-- Start of the form -->
+  <form action="#" method="post" style="background-color: #ccf2ff; padding: 20px;">
+
+    <!-- First Name -->
+    <label for="firstName">First Name:</label><br>
+    <input type="text" id="firstName" name="firstName"><br><br>
+
+    <!-- Last Name -->
+    <label for="lastName">Last Name:</label><br>
+    <input type="text" id="lastName" name="lastName"><br><br>
+
+    <!-- Dropdown menu -->
+    <label for="topic">Select Favorite Alien Movie:</label><br>
+    <select id="topic" name="topic">
+      <option value="">--Choose a movie--</option>
+      <option value="alien vs. predator">Alien vs. Predator</option>
+      <option value="alien vs. predator: requiem">Alien vs. Predator: Requiem</option>
+      <option value="prometheus">Prometheus</option>
+      <option value="alien: covenant">Alien: Covenant</option>
+      <option value="alien: earth">Alien: Earth</option>
+      <option value="alien">Alien</option>
+      <option value="alien: romulus">Alien: Romulus</option>
+      <option value="aliens">Aliens</option>
+      <option value="aliens 3">Alien 3</option>
+      <option value="Alien: Resurrection">Alien: Resurrection</option>
+      <option value="not applicable">Not Applicable</option>
+    </select><br><br>
+
+    <!-- Radio buttons -->
+    <fieldset style="padding: 10px;">
+      <legend>How do you watch your movies?</legend>
+      <input type="radio" id="TV" name="preference" value="TV">
+      <label for="TV">TV</label><br>
+      <input type="radio" id="Mobile/Tablet" name="prefernce" value="Mobile/Tablet">
+      <label for="Mobile/Tablet">Mobile/Tablet</label><br>
+      <input type="radio" id="Other" name="preference" value="Other">
+      <label for="Other">Other</label>
+    </fieldset><br>
+
+    <!-- Comment box -->
+    <label for="comments">What was your first Alien movie experience?</label><br>
+    <textarea id="comments" name="comments" style="background-color: #ffffcc; width: 100%; height: 100px;"></textarea><br><br>
+
+    <!-- Submit and Reset buttons -->
+    <input type="submit" value="Submit" style="background-color: green; color: white; padding: 10px 20px;">
+    <input type="reset" value="Reset" style="background-color: red; color: white; padding: 10px 20px;">
+
+  </form>
